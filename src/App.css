@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+.box {
+  margin: 10px auto;
+  padding: 15px;
+  width: 300px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.parent {
+  background-color: #ff7eb3;
+}
+
+.child {
+  background-color: #7afcff;
+  color: black;
+}
+
+.final {
+  background-color: #00c9a7;
+  color: white;
+  font-weight: bold;
+}
+
+.box:hover {
+  transform: scale(1.05);
+}
